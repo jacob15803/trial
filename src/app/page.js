@@ -23,7 +23,7 @@ const bull = (
 );
 const moveies=[
   {
-  name:"avengers",
+  name:"avensadgers",
   img:"https://th.bing.com/th/id/OIP.OPqKjxs7lcWH3TOVTKpwRwHaDt?w=259&h=174&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
   descby:"ashd"
 
