@@ -1,0 +1,6 @@
+git branch
+git branch branch-name
+git checkout -b branch-name
+git add .
+git commit -m "Ad"
+git push -u origin branch-name
